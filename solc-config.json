@@ -1,0 +1,14 @@
+{
+  "language": "Solidity",
+  "sources": {
+    "contracts/tokens/SimpleUSDT.sol": {
+      "content": "// SPDX-License-Identifier: MIT\npragma solidity ^0.8.19;\n\ncontract SimpleUSDT {\n    string public name = \"Simple USDT\";\n}"
+    }
+  },
+  "settings": {
+    "optimizer": {"enabled": true, "runs": 200},
+    "outputSelection": {
+      "*": {"*": ["abi", "evm.bytecode"]}
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "network": "Tron Nile Testnet",
+  "timestamp": "2026-02-08T15:52:36.797Z",
+  "contractAddress": "419b77f3089ad8d2bcc4e5a246801dc51754c38ca3",
+  "deployerAddress": "TQQ7Fut3ERM2Y6CY9H2HzDufyM28jm9uyw",
+  "contractInfo": {
+    "name": "Tether USD",
+    "symbol": "USDT",
+    "decimals": "6",
+    "totalSupply": "1000000000000000",
+    "owner": "419e475d80de6d785a0ca5461cddb998694027b0b0"
+  },
+  "urls": {
+    "tronscan": "https://nile.tronscan.org/#/contract/419b77f3089ad8d2bcc4e5a246801dc51754c38ca3",
+    "transaction": "https://nile.tronscan.org/#/transaction/undefined",
+    "api": "https://nile.trongrid.io/v1/contracts/419b77f3089ad8d2bcc4e5a246801dc51754c38ca3"
+  }
+}

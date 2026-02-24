@@ -1,0 +1,14 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"type": "npm",
+			"script": "deploy",
+			"problemMatcher": [
+				"$eslint-compact"
+			],
+			"label": "npm: deploy",
+			"detail": "node deploy.js"
+		}
+	]
+}
